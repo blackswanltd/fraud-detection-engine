@@ -1,0 +1,11 @@
+test_confusion_counts (test_model.FraudTests.test_confusion_counts) ... ok
+test_holdout (test_model.FraudTests.test_holdout) ... ok
+test_probability_bounds (test_model.FraudTests.test_probability_bounds) ... ok
+test_reproducibility (test_model.FraudTests.test_reproducibility) ... ok
+test_schema (test_model.FraudTests.test_schema) ... ok
+test_threshold_behavior (test_model.FraudTests.test_threshold_behavior) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.040s
+
+OK
